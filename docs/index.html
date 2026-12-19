@@ -36,8 +36,10 @@
   <button class="nav-link dropdown-toggle" type="button" id="dropdown-articles" data-bs-toggle="dropdown" aria-expanded="false" aria-haspopup="true">Articles</button>
   <ul class="dropdown-menu" aria-labelledby="dropdown-articles">
 <li><a class="dropdown-item" href="articles/instructions.html">Instructions for BST260 projects, 2026</a></li>
+    <li><a class="dropdown-item" href="articles/nhanes.html">BMI and systolic blood pressure in NHANES</a></li>
     <li><a class="dropdown-item" href="articles/proposal.html">BST 260 Final Project Proposal</a></li>
     <li><a class="dropdown-item" href="articles/stubs.html">Stubs for BST260 projects, 2026</a></li>
+    <li><a class="dropdown-item" href="articles/waterborne-seasonality.html">Seasonality of waterborne outbreaks</a></li>
   </ul>
 </li>
       </ul>
@@ -54,12 +56,23 @@
 </nav><div class="container template-home">
 <div class="row">
   <main id="main" class="col-md-9"><div class="section level1">
-<div class="page-header"><h1 id="finalproject">finalproject<a class="anchor" aria-label="anchor" href="#finalproject"></a>
+<div class="page-header"><h1 id="final-project">Final project<a class="anchor" aria-label="anchor" href="#final-project"></a>
 </h1></div>
-<p>Instructions and template for projects for 2026 HSPH BST260</p>
-<p>Your project will be a working GitHub pages site that presents your interpretation of features of public health datasets.</p>
-<p>Please see <a href="https://vjcitn.github.io/bst260project-template/articles/instructions.html" class="external-link">instructions</a> to set up the infrastructure for your project and to learn about available datasets</p>
-<p>Please see <a href="https://vjcitn.github.io/bst260project-template/articles/stubs.html" class="external-link">project suggestion text</a> for some suggestions of how you might proceed with project work on selected datasets. More content will be added to this page in the near future.</p>
+<p>This project explores two public health datasets. The first analysis looks at BMI and systolic blood pressure in NHANES adults aged 40 to 79. The second compares the timing of reported waterborne outbreaks across water exposure types.</p>
+<div class="section level2">
+<h2 id="analyses">Analyses<a class="anchor" aria-label="anchor" href="#analyses"></a>
+</h2>
+<p><a href="articles/nhanes.html">BMI and systolic blood pressure in NHANES</a></p>
+<p><a href="articles/waterborne-seasonality.html">Seasonality of waterborne outbreaks</a></p>
+<p>Each article includes the data selection, R code, results, and limitations.</p>
+<p>The NHANES teaching data are resampled. The outbreak records describe reported events rather than population risk.</p>
+</div>
+<div class="section level2">
+<h2 id="data-sources">Data sources<a class="anchor" aria-label="anchor" href="#data-sources"></a>
+</h2>
+<p>The NHANES teaching data come from the <a href="https://cran.r-project.org/package=NHANES" class="external-link">NHANES R package</a>.</p>
+<p>The outbreak records come from the <a href="https://data.cdc.gov/api/v3/views/5xkq-dg7x/query.json" class="external-link">CDC National Outbreak Reporting System</a>.</p>
+</div>
 </div>
   </main><aside class="col-md-3"><div class="links">
 <h2 data-toc-skip>Links</h2>

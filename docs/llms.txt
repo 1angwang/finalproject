@@ -1,20 +1,31 @@
-# finalproject
+# Final project
 
-Instructions and template for projects for 2026 HSPH BST260
+This project explores two public health datasets. The first analysis
+looks at BMI and systolic blood pressure in NHANES adults aged 40 to 79.
+The second compares the timing of reported waterborne outbreaks across
+water exposure types.
 
-Your project will be a working GitHub pages site that presents your
-interpretation of features of public health datasets.
+## Analyses
 
-Please see
-[instructions](https://vjcitn.github.io/bst260project-template/articles/instructions.html)
-to set up the infrastructure for your project and to learn about
-available datasets
+[BMI and systolic blood pressure in
+NHANES](https://1angwang.github.io/finalproject/articles/nhanes.md)
 
-Please see [project suggestion
-text](https://vjcitn.github.io/bst260project-template/articles/stubs.html)
-for some suggestions of how you might proceed with project work on
-selected datasets. More content will be added to this page in the near
-future.
+[Seasonality of waterborne
+outbreaks](https://1angwang.github.io/finalproject/articles/waterborne-seasonality.md)
+
+Each article includes the data selection, R code, results, and
+limitations.
+
+The NHANES teaching data are resampled. The outbreak records describe
+reported events rather than population risk.
+
+## Data sources
+
+The NHANES teaching data come from the [NHANES R
+package](https://cran.r-project.org/package=NHANES).
+
+The outbreak records come from the [CDC National Outbreak Reporting
+System](https://data.cdc.gov/api/v3/views/5xkq-dg7x/query.json).
 
 # Package index
 
@@ -36,7 +47,11 @@ future.
 
 - [Instructions for BST260 projects,
   2026](https://1angwang.github.io/finalproject/articles/instructions.md):
+- [BMI and systolic blood pressure in
+  NHANES](https://1angwang.github.io/finalproject/articles/nhanes.md):
 - [BST 260 Final Project
   Proposal](https://1angwang.github.io/finalproject/articles/proposal.md):
 - [Stubs for BST260 projects,
   2026](https://1angwang.github.io/finalproject/articles/stubs.md):
+- [Seasonality of waterborne
+  outbreaks](https://1angwang.github.io/finalproject/articles/waterborne-seasonality.md):
